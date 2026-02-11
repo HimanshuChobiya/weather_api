@@ -1,0 +1,5 @@
+API_KEY = 'df33ddf4029e29f190d4abd5f79931aa'
+CITY = 'London'
+CSV_FILE = 'weather_data.csv'
+EXCEL_FILE = 'weather_data.xlsx'
+XML_FILE = 'weather_data.xml'
