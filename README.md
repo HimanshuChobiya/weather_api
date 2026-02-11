@@ -1,0 +1,1 @@
+"This is a normal usecase of API using postman and openAPI"
